@@ -42,7 +42,7 @@ public class MainBai2Temp {
         System.out.println("-> Độ dài dữ liệu hiện có trong bộ đệm RAM: " + initialLen + " byte (Đang trống)");
 
         // Bước 2: Nhập thông tin sinh viên vào bộ đệm tạm thời
-        String studentData = "SV202301#Nguyen Van An#2004-10-25#Ha Noi";
+        String studentData = "CT070263#HO DUC VINH#07/01/2004#QUYNH ANH, NGHE AN";
         System.out.println("\n--- BƯỚC 2: Nhập dữ liệu sinh viên vào bộ đệm tạm thời ---");
         System.out.println("Dữ liệu gửi xuống: \"" + studentData + "\"");
         ResponseAPDU setResp = CardTerminalHelper.sendStringCommand(

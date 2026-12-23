@@ -293,10 +293,10 @@ public class Lab2SmartCardApp extends Application {
         grid.setPadding(new Insets(12));
         grid.setStyle("-fx-background-color: #f8fafc; -fx-border-color: #e2e8f0; -fx-border-radius: 8; -fx-background-radius: 8;");
 
-        txtMaSV = new TextField("SV202301");
-        txtHoTen = new TextField("Nguyen Van An");
-        txtNgaySinh = new TextField("2004-10-25");
-        txtQueQuan = new TextField("Ha Noi");
+        txtMaSV = new TextField("CT070263");
+        txtHoTen = new TextField("HO DUC VINH");
+        txtNgaySinh = new TextField("07/01/2004");
+        txtQueQuan = new TextField("QUYNH ANH, NGHE AN");
 
         grid.add(new Label("Mã sinh viên:"), 0, 0);
         grid.add(txtMaSV, 1, 0);

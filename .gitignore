@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# Eclipse / IDE metadata
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+
+# Local tool hooks
+.github/modernize/
+
+# Compiled & temporary files
+*.class
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
